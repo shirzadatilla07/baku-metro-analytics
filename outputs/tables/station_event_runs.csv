@@ -1,0 +1,13 @@
+station_id,station,line,start,end,days,avg_pct_vs_expected,kənar_hadisə
+S01,İçərişəhər,Red,2025-09-15,2025-09-21,7,64.51614523467522,E02: Yeni tədris ilinin başlanğıcı (15 sentyabr)
+S08,Koroğlu,Red,2026-05-17,2026-05-19,3,-33.67725797686402,"E05: 13-cü Ümumdünya Şəhər Forumu (WUF13), Bakı - metro gücləndirilmiş reji"
+S20,Elmlər Akademiyası,Green,2026-05-17,2026-05-22,6,-36.890337962435304,"E05: 13-cü Ümumdünya Şəhər Forumu (WUF13), Bakı - metro gücləndirilmiş reji"
+S20,Elmlər Akademiyası,Green,2026-09-15,2026-09-18,4,64.52531351240938,E08: Yeni tədris ili: bütün xətlərdə qatar intervalları qısaldıldı
+S20,Elmlər Akademiyası,Green,2026-09-23,2026-09-25,3,-38.90644693038697,
+S22,Cəfər Cabbarlı,Green,2025-09-15,2025-09-17,3,73.3513172269667,E02: Yeni tədris ilinin başlanğıcı (15 sentyabr)
+S24,Memar Əcəmi-2,Purple,2025-11-29,2025-12-01,3,-37.18791557667615,
+S25,8 Noyabr,Purple,2026-09-16,2026-09-18,3,51.929504873050234,
+S25,8 Noyabr,Purple,2026-09-23,2026-09-25,3,-29.879616930498386,
+S26,Avtovağzal,Purple,2025-02-21,2025-02-24,4,-19.882315818553753,
+S26,Avtovağzal,Purple,2026-09-15,2026-09-18,4,51.50773545089138,E08: Yeni tədris ili: bütün xətlərdə qatar intervalları qısaldıldı
+S27,Xocəsən,Purple,2026-09-15,2026-09-18,4,50.59288167883756,E08: Yeni tədris ili: bütün xətlərdə qatar intervalları qısaldıldı

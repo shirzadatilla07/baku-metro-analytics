@@ -1,0 +1,5 @@
+day_type,days,avg_trips,ratio_to_workday
+holiday,51,439224.0,0.654
+saturday,78,499141.0,0.744
+sunday,78,390544.0,0.582
+workday,384,671214.0,1.0

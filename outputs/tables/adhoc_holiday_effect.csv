@@ -1,0 +1,17 @@
+holiday_group,days,avg_trips,ratio_to_workday
+Novruz + Ramazan,2,344324.0,0.513
+Yeni il,5,375983.0,0.56
+Həmrəylik günü (31 Dek),1,384007.0,0.572
+Novruz,12,390023.0,0.581
+Ümumxalq hüzn günü (20 Yan),2,395673.0,0.589
+Qurban + Müstəqillik günü,1,401130.0,0.598
+Qurban,4,419893.0,0.626
+Milli Qurtuluş günü,3,425854.0,0.634
+Müstəqillik günü,2,448427.0,0.668
+Digər,2,450931.0,0.672
+Silahlı Qüvvələr günü,2,468352.0,0.698
+Seçki günü,1,482771.0,0.719
+Ramazan,5,493754.0,0.736
+Qələbə günü (9 May),3,521636.0,0.777
+Zəfər günü,2,538315.0,0.802
+Qadınlar günü,4,572373.0,0.853

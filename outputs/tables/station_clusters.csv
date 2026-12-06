@@ -1,0 +1,28 @@
+station_id,avg_daily,weekend_ratio,summer_ratio,log_volume,station,line,cluster,tip
+S01,19385.164383561645,0.6685169015368525,0.6643480579575863,4.287469488117077,İçərişəhər,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S02,28910.66575342466,0.8274707677014708,0.7618344671104738,4.461058092698314,Sahil,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S03,50754.871232876714,0.6535088111473455,0.7246582091155976,4.705477730290364,28 May,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S04,43608.92054794521,0.5904317794763101,0.6378286457212046,4.6395753367107355,Gənclik,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S05,44488.8,0.6597232745967421,0.7351919501531177,4.648250691645846,Nəriman Nərimanov,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S06,1572.0739726027398,0.3828559877752062,0.7865954642130419,3.1964729775413927,Bakmil,Red,2,Kiçik həcmli / periferiya stansiyaları
+S07,8473.410958904109,0.5736196129817874,0.8028919427083996,3.9280582701217677,Ulduz,Red,2,Kiçik həcmli / periferiya stansiyaları
+S08,55478.57534246575,0.7124750602534005,0.8130950759677282,4.74412530011484,Koroğlu,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S09,23779.994520547945,0.6997092010880899,0.7280754790317352,4.37621175021135,Qara Qarayev,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S10,35956.80547945206,0.7296021096377645,0.7436515005657567,4.555781100628672,Neftçilər,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S11,27400.33698630137,0.7306387743980667,0.7522232786091626,4.437755904075541,Xalqlar Dostluğu,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S12,31752.98904109589,0.7048265360485721,0.7500393285585399,4.501784613500539,Əhmədli,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S13,17672.460273972603,0.7610563298091868,0.6990460558472112,4.2472970140813135,Həzi Aslanov,Red,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S14,3308.035616438356,0.6140958962303557,0.8020770516193175,3.519570176799304,Dərnəgül,Green,2,Kiçik həcmli / periferiya stansiyaları
+S15,21244.479452054795,0.6719101384678388,0.7250097639613591,4.327246094151359,Azadlıq prospekti,Green,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S16,9554.29315068493,0.6870866770675882,0.7260103030989553,3.980198562441542,Nəsimi,Green,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S17,25735.71780821918,0.7870416220390815,0.7761413659856692,4.4105362858871855,Memar Əcəmi,Green,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S18,49019.13424657534,0.6877076120927882,0.7495441384795846,4.690365636674213,20 Yanvar,Green,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S19,30272.802739726027,0.7276756019610812,0.7385878696914316,4.481052631001137,İnşaatçılar,Green,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S20,36946.13150684931,0.4235112193008417,0.46907868264932767,4.5675689717380905,Elmlər Akademiyası,Green,1,"Tədris mövsümü yönümlü (yayda ~yarıya düşür, istirahət günü zəif)"
+S21,18964.7698630137,0.6248115118488969,0.7096709426766811,4.2779475769186055,Nizami,Green,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S22,3298.682191780822,0.3964339061064837,0.5518422278609585,3.518340475895604,Cəfər Cabbarlı,Green,1,"Tədris mövsümü yönümlü (yayda ~yarıya düşür, istirahət günü zəif)"
+S23,12923.421917808218,0.5062456894082757,0.7462828126183475,4.111377523198827,Xətai,Green,2,Kiçik həcmli / periferiya stansiyaları
+S24,1571.3917808219178,0.6460831599225678,0.6716315120979365,3.1962844772338332,Memar Əcəmi-2,Purple,2,Kiçik həcmli / periferiya stansiyaları
+S25,4280.542465753425,0.5767308356797184,0.7037979485072149,3.631498809890451,8 Noyabr,Purple,2,Kiçik həcmli / periferiya stansiyaları
+S26,12112.698630136987,0.6702511175374413,0.7124896149226166,4.0832409118970165,Avtovağzal,Purple,0,"Əsas magistral stansiyalar (yüksək həcm, 'ortalama' profil)"
+S27,2911.3698630136987,0.6504830185524,0.7503747775326801,3.4640973821005154,Xocəsən,Purple,2,Kiçik həcmli / periferiya stansiyaları

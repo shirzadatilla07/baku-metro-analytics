@@ -1,0 +1,304 @@
+date,holiday_name,holiday_group,is_shifted_day_off
+2015-01-01,Yeni il bayramı,Yeni il,False
+2015-01-02,Yeni il bayramı,Yeni il,False
+2015-01-20,Ümumxalq hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2015-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2015-03-09,Beynəlxalq qadınlar günü (Dəyişdirilmiş tarix),Qadınlar günü,True
+2015-03-20,Novruz bayramı,Novruz,False
+2015-03-21,Novruz bayramı,Novruz,False
+2015-03-22,Novruz bayramı,Novruz,False
+2015-03-23,Novruz bayramı,Novruz,False
+2015-03-24,Novruz bayramı,Novruz,False
+2015-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2015-03-26,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2015-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2015-05-11,Faşizm üzərində Qələbə günü (Dəyişdirilmiş tarix),Qələbə günü (9 May),True
+2015-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2015-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2015-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2015-07-17,Ramazan bayramı,Ramazan,False
+2015-07-18,Ramazan bayramı,Ramazan,False
+2015-07-20,Ramazan bayramı (Dəyişdirilmiş tarix),Ramazan,True
+2015-09-24,Qurban bayramı,Qurban,False
+2015-09-25,Qurban bayramı,Qurban,False
+2015-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2015-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2016-01-01,Yeni il bayramı,Yeni il,False
+2016-01-02,Yeni il bayramı,Yeni il,False
+2016-01-04,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2016-01-20,Ümumxalq hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2016-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2016-03-20,Novruz bayramı,Novruz,False
+2016-03-21,Novruz bayramı,Novruz,False
+2016-03-22,Novruz bayramı,Novruz,False
+2016-03-23,Novruz bayramı,Novruz,False
+2016-03-24,Novruz bayramı,Novruz,False
+2016-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2016-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2016-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2016-05-30,Müstəqillik Günü (Dəyişdirilmiş tarix),Müstəqillik günü,True
+2016-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2016-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2016-06-27,Azərbaycan Respublikasının Silahlı Qüvvələri günü (Dəyişdirilmiş tarix),Silahlı Qüvvələr günü,True
+2016-07-06,Ramazan bayramı,Ramazan,False
+2016-07-07,Ramazan bayramı,Ramazan,False
+2016-09-12,Qurban bayramı,Qurban,False
+2016-09-13,Qurban bayramı,Qurban,False
+2016-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2016-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2017-01-01,Yeni il bayramı,Yeni il,False
+2017-01-02,Yeni il bayramı,Yeni il,False
+2017-01-03,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2017-01-04,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2017-01-20,Ümumxalq hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2017-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2017-03-20,Novruz bayramı,Novruz,False
+2017-03-21,Novruz bayramı,Novruz,False
+2017-03-22,Novruz bayramı,Novruz,False
+2017-03-23,Novruz bayramı,Novruz,False
+2017-03-24,Novruz bayramı,Novruz,False
+2017-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2017-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2017-05-29,Müstəqillik Günü (Dəyişdirilmiş tarix),Müstəqillik günü,True
+2017-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2017-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü və Ramazan bayramı,Silahlı Qüvvələr günü,False
+2017-06-27,Ramazan bayramı,Ramazan,False
+2017-06-28,Ramazan bayramı,Ramazan,False
+2017-09-01,Qurban bayramı,Qurban,False
+2017-09-02,Qurban bayramı,Qurban,False
+2017-09-04,Qurban bayramı (Dəyişdirilmiş tarix),Qurban,True
+2017-11-09,Azərbaycan Respublikasının Dövlət bayrağı günü,Digər,False
+2017-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2018-01-01,Yeni il bayramı,Yeni il,False
+2018-01-02,Yeni il bayramı,Yeni il,False
+2018-01-03,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2018-01-20,Ümumxalq hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2018-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2018-03-20,Novruz bayramı,Novruz,False
+2018-03-21,Novruz bayramı,Novruz,False
+2018-03-22,Novruz bayramı,Novruz,False
+2018-03-23,Novruz bayramı,Novruz,False
+2018-03-24,Novruz bayramı,Novruz,False
+2018-03-26,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2018-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2018-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2018-06-15,Azərbaycan xalqının milli qurtuluş günü və Ramazan bayramı + Ramazan bayramı,Milli Qurtuluş günü + Ramazan,False
+2018-06-16,Ramazan bayramı,Ramazan,False
+2018-06-18,Ramazan bayramı (Dəyişdirilmiş tarix),Ramazan,True
+2018-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2018-08-22,Qurban bayramı,Qurban,False
+2018-08-23,Qurban bayramı,Qurban,False
+2018-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2018-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2019-01-01,Yeni il bayramı,Yeni il,False
+2019-01-02,Yeni il bayramı,Yeni il,False
+2019-01-20,Ümumxalq hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2019-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2019-03-20,Novruz bayramı,Novruz,False
+2019-03-21,Novruz bayramı,Novruz,False
+2019-03-22,Novruz bayramı,Novruz,False
+2019-03-23,Novruz bayramı,Novruz,False
+2019-03-24,Novruz bayramı,Novruz,False
+2019-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2019-03-26,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2019-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2019-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2019-06-05,Ramazan bayramı,Ramazan,False
+2019-06-06,Ramazan bayramı,Ramazan,False
+2019-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2019-06-17,Azərbaycan xalqının milli qurtuluş günü (Dəyişdirilmiş tarix),Milli Qurtuluş günü,True
+2019-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2019-08-12,Qurban bayramı,Qurban,False
+2019-08-13,Qurban bayramı,Qurban,False
+2019-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2019-11-11,Azərbaycan Respublikasının Dövlət Bayrağı günü (Dəyişdirilmiş tarix),Digər,True
+2019-12-27,Bələdiyyə seçkiləri günü,Seçki günü,False
+2019-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2020-01-01,Yeni il bayramı,Yeni il,False
+2020-01-02,Yeni il bayramı,Yeni il,False
+2020-01-03,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2020-01-06,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2020-01-20,Ümumxalq hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2020-02-09,Azərbaycan Respublikasının Milli Məclisinə seçkilər günü,Seçki günü,False
+2020-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2020-03-09,Beynəlxalq qadınlar günü (Dəyişdirilmiş tarix),Qadınlar günü,True
+2020-03-20,Novruz bayramı,Novruz,False
+2020-03-21,Novruz bayramı,Novruz,False
+2020-03-22,Novruz bayramı,Novruz,False
+2020-03-23,Novruz bayramı,Novruz,False
+2020-03-24,Novruz bayramı,Novruz,False
+2020-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2020-03-26,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2020-03-27,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2020-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2020-05-11,Faşizm üzərində Qələbə günü (Dəyişdirilmiş tarix),Qələbə günü (9 May),True
+2020-05-24,Ramazan bayramı,Ramazan,False
+2020-05-25,Ramazan bayramı,Ramazan,False
+2020-05-26,Ramazan bayramı (Dəyişdirilmiş tarix),Ramazan,True
+2020-05-27,Müstəqillik Günü (Dəyişdirilmiş tarix),Müstəqillik günü,True
+2020-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2020-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2020-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2020-07-31,Qurban bayramı,Qurban,False
+2020-08-01,Qurban bayramı,Qurban,False
+2020-08-03,Qurban bayramı (Dəyişdirilmiş tarix),Qurban,True
+2020-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2020-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2021-01-01,Yeni il bayramı,Yeni il,False
+2021-01-02,Yeni il bayramı,Yeni il,False
+2021-01-04,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2021-01-20,Ümumxalq hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2021-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2021-03-20,Novruz bayramı,Novruz,False
+2021-03-21,Novruz bayramı,Novruz,False
+2021-03-22,Novruz bayramı,Novruz,False
+2021-03-23,Novruz bayramı,Novruz,False
+2021-03-24,Novruz bayramı,Novruz,False
+2021-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2021-03-26,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2021-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2021-05-10,Faşizm üzərində Qələbə günü (Dəyişdirilmiş tarix),Qələbə günü (9 May),True
+2021-05-13,Ramazan bayramı,Ramazan,False
+2021-05-14,Ramazan bayramı,Ramazan,False
+2021-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2021-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2021-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2021-06-28,Azərbaycan Respublikasının Silahlı Qüvvələri günü (Dəyişdirilmiş tarix),Silahlı Qüvvələr günü,True
+2021-07-20,Qurban bayramı,Qurban,False
+2021-07-21,Qurban bayramı,Qurban,False
+2021-11-08,Zəfər Günü,Zəfər günü,False
+2021-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2021-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2022-01-01,Yeni il bayramı,Yeni il,False
+2022-01-02,Yeni il bayramı,Yeni il,False
+2022-01-03,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2022-01-04,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2022-01-20,Ümumxalq Hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2022-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2022-03-21,Novruz bayramı,Novruz,False
+2022-03-22,Novruz bayramı,Novruz,False
+2022-03-23,Novruz bayramı,Novruz,False
+2022-03-24,Novruz bayramı,Novruz,False
+2022-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2022-05-02,Ramazan bayramı,Ramazan,False
+2022-05-03,Ramazan bayramı,Ramazan,False
+2022-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2022-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2022-05-29,Müstəqillik Günü (Dəyişdirilmiş tarix),Müstəqillik günü,True
+2022-05-30,Müstəqillik Günü (Dəyişdirilmiş tarix),Müstəqillik günü,True
+2022-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2022-06-27,Azərbaycan Respublikasının Silahlı Qüvvələri günü (Dəyişdirilmiş tarix),Silahlı Qüvvələr günü,True
+2022-07-09,Qurban bayramı,Qurban,False
+2022-07-10,Qurban bayramı,Qurban,False
+2022-07-11,Qurban bayramı (Dəyişdirilmiş tarix),Qurban,True
+2022-07-12,Qurban bayramı (Dəyişdirilmiş tarix),Qurban,True
+2022-11-08,Zəfər Günü,Zəfər günü,False
+2022-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2022-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2023-01-01,Yeni il bayramı,Yeni il,False
+2023-01-02,Yeni il bayramı,Yeni il,False
+2023-01-03,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2023-01-04,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2023-01-20,Ümumxalq Hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2023-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2023-03-20,Novruz bayramı,Novruz,False
+2023-03-21,Novruz bayramı,Novruz,False
+2023-03-22,Novruz bayramı,Novruz,False
+2023-03-23,Novruz bayramı,Novruz,False
+2023-03-24,Novruz bayramı,Novruz,False
+2023-04-21,Ramazan bayramı,Ramazan,False
+2023-04-22,Ramazan bayramı,Ramazan,False
+2023-04-24,Ramazan bayramı (Dəyişdirilmiş tarix),Ramazan,True
+2023-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2023-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2023-05-29,Müstəqillik Günü (Dəyişdirilmiş tarix),Müstəqillik günü,True
+2023-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2023-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2023-06-28,Qurban bayramı,Qurban,False
+2023-06-29,Qurban bayramı,Qurban,False
+2023-11-08,Zəfər Günü,Zəfər günü,False
+2023-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2023-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2024-01-01,Yeni il bayramı,Yeni il,False
+2024-01-02,Yeni il bayramı,Yeni il,False
+2024-01-03,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2024-01-04,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2024-01-05,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2024-01-20,Ümumxalq Hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2024-02-07,Azərbaycan Respublikası Prezidenti seçkiləri günü,Seçki günü,False
+2024-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2024-03-20,Novruz bayramı,Novruz,False
+2024-03-21,Novruz bayramı,Novruz,False
+2024-03-22,Novruz bayramı,Novruz,False
+2024-03-23,Novruz bayramı,Novruz,False
+2024-03-24,Novruz bayramı,Novruz,False
+2024-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2024-03-26,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2024-04-10,Ramazan bayramı,Ramazan,False
+2024-04-11,Ramazan bayramı,Ramazan,False
+2024-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2024-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2024-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2024-06-16,Qurban bayramı,Qurban,False
+2024-06-17,Qurban bayramı,Qurban,False
+2024-06-18,Qurban bayramı (Dəyişdirilmiş tarix),Qurban,True
+2024-06-19,Qurban bayramı (Dəyişdirilmiş tarix),Qurban,True
+2024-11-08,Zəfər Günü,Zəfər günü,False
+2024-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2024-11-11,Azərbaycan Respublikasının Dövlət Bayrağı günü (Dəyişdirilmiş tarix),Digər,True
+2024-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2025-01-01,Yeni il bayramı,Yeni il,False
+2025-01-02,Yeni il bayramı,Yeni il,False
+2025-01-03,Yeni il bayramı (Dəyişdirilmiş tarix),Yeni il,True
+2025-01-20,Ümumxalq Hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2025-01-29,Bələdiyyə seçkiləri günü,Seçki günü,False
+2025-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2025-03-10,Beynəlxalq qadınlar günü (Dəyişdirilmiş tarix),Qadınlar günü,True
+2025-03-20,Novruz bayramı,Novruz,False
+2025-03-21,Novruz bayramı,Novruz,False
+2025-03-22,Novruz bayramı,Novruz,False
+2025-03-23,Novruz bayramı,Novruz,False
+2025-03-24,Novruz bayramı,Novruz,False
+2025-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2025-03-26,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2025-03-30,Ramazan bayramı,Ramazan,False
+2025-03-31,Ramazan bayramı,Ramazan,False
+2025-04-01,Ramazan bayramı (Dəyişdirilmiş tarix),Ramazan,True
+2025-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2025-05-28,Müstəqillik Günü,Müstəqillik günü,False
+2025-06-06,Qurban bayramı,Qurban,False
+2025-06-07,Qurban bayramı,Qurban,False
+2025-06-09,Qurban bayramı (Dəyişdirilmiş tarix),Qurban,True
+2025-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2025-06-16,Azərbaycan xalqının milli qurtuluş günü (Dəyişdirilmiş tarix),Milli Qurtuluş günü,True
+2025-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2025-11-08,Zəfər Günü,Zəfər günü,False
+2025-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2025-11-10,Zəfər Günü (Dəyişdirilmiş tarix),Zəfər günü,True
+2025-11-11,Azərbaycan Respublikasının Dövlət Bayrağı günü (Dəyişdirilmiş tarix),Digər,True
+2025-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False
+2026-01-01,Yeni il bayramı,Yeni il,False
+2026-01-02,Yeni il bayramı,Yeni il,False
+2026-01-20,Ümumxalq Hüzn günü,Ümumxalq hüzn günü (20 Yan),False
+2026-03-08,Beynəlxalq qadınlar günü,Qadınlar günü,False
+2026-03-09,Beynəlxalq qadınlar günü (Dəyişdirilmiş tarix),Qadınlar günü,True
+2026-03-20,Novruz bayramı + Ramazan bayramı,Novruz + Ramazan,False
+2026-03-21,Novruz bayramı + Ramazan bayramı,Novruz + Ramazan,False
+2026-03-22,Novruz bayramı,Novruz,False
+2026-03-23,Novruz bayramı,Novruz,False
+2026-03-24,Novruz bayramı,Novruz,False
+2026-03-25,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2026-03-26,Novruz bayramı (Dəyişdirilmiş tarix),Novruz,True
+2026-03-27,Ramazan bayramı (Dəyişdirilmiş tarix),Ramazan,True
+2026-03-30,Ramazan bayramı (Dəyişdirilmiş tarix),Ramazan,True
+2026-05-09,Faşizm üzərində Qələbə günü,Qələbə günü (9 May),False
+2026-05-11,Faşizm üzərində Qələbə günü (Dəyişdirilmiş tarix),Qələbə günü (9 May),True
+2026-05-27,Qurban bayramı,Qurban,False
+2026-05-28,Qurban bayramı + Müstəqillik Günü,Qurban + Müstəqillik günü,False
+2026-05-29,Müstəqillik Günü (Dəyişdirilmiş tarix),Müstəqillik günü,True
+2026-06-15,Azərbaycan xalqının milli qurtuluş günü,Milli Qurtuluş günü,False
+2026-06-26,Azərbaycan Respublikasının Silahlı Qüvvələri günü,Silahlı Qüvvələr günü,False
+2026-11-08,Zəfər Günü,Zəfər günü,False
+2026-11-09,Azərbaycan Respublikasının Dövlət Bayrağı günü,Digər,False
+2026-11-10,Zəfər Günü (Dəyişdirilmiş tarix),Zəfər günü,True
+2026-12-31,Dünya azərbaycanlılarının həmrəyliyi günü,Həmrəylik günü (31 Dek),False

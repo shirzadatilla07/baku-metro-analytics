@@ -1,0 +1,13 @@
+Yoxlama,Nəticə,Status,Qərar / izah
+Fayl strukturu,"2025: ';' ayırıcı, CRLF. 2026: ',' ayırıcı, UTF-8 BOM, 4 boş əlavə sütun",Uyğunsuzluq,Hər fayl üçün ayrı oxuyucu
+Tarix formatı,"Başlıq 'gün.ay.il' deyir, dəyərlər ISO 'YYYY-MM-DD 00:00:00,000'; təqvim faylı 'ay/gün/il'",Uyğunsuzluq,Üç format vahid tarixə çevrildi
+Stansiya adları,"48 fərqli ad -> 27 stansiya (2025: Azərbaycan hərfləri, 2026: latın transliterasiyası)",Uyğunsuzluq,Master data (golden record): data/reference/station_master.csv
+Dublikat stansiya-gün,0,OK,
+Qeyri-müsbət dəyər,0,OK,
+Tamlıq (çatışmayan stansiya-gün),"77: Avtovağzal 38, Xocəsən 39",Diqqət,"2026-09-23-dən bu iki stansiyaya giriş müvəqqəti PULSUZDUR; dataset kart/NFC doğrulamasını saydığı üçün gedişlər qeydə alınmır. Bu data itkisi deyil, ölçmə artefaktıdır -> bu stansiyalar müqayisə edilə bilən şəbəkədən çıxarıldı"
+Ekstremal aşağı dəyər,"1: Avtovağzal, 2026-09-25, 8 gediş (adi: ~11,628)",Diqqət,Pulsuz girişdən sonrakı qalıq qeyd; analizdən xaric
+Rəsmi statistika ilə uzlaşma: 2025 ili,"dataset 226,803,167 vs rəsmi 226,803,100; fərq +67 (0.00003%)",OK,Dövlət Statistika Komitəsi (abc.az)
+Rəsmi statistika ilə uzlaşma: yan-sen 2025,"dataset 162,575,880 vs rəsmi 162,575,800; fərq +80 (0.00005%)",OK,Dövlət Statistika Komitəsi (abc.az)
+İstehsalat təqvimi: təkrarlar,308 sətir -> 303 unikal tarix; 5 təkrar tarix (üst-üstə düşən bayramlar),Həll edildi,Eyni tarixdə adlar birləşdirildi
+İstehsalat təqvimi: əhatə,Yalnız qeyri-iş (bayram) günləri; şənbə/bazar və 'iş günü ilə əvəzləmə' (iş şənbələri) yoxdur,Məhdudiyyət,Şənbə/bazar özümüz hesablanır
+Xətt məlumatı (Qırmızı/Yaşıl/Bənövşəyi),Mənbə datasında yoxdur,Məhdudiyyət,Analitik təyin edilib (13/10/4 sayı Vikipediya ilə uyğundur); data sahibi ilə təsdiqlənməlidir
